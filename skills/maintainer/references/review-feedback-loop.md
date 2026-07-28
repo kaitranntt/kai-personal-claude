@@ -6,6 +6,17 @@ Step 8.5 of the maintainer workflow. Also used by `--scan-reviews` mode.
 
 After PR is created (Step 8), automatically enter a fix loop that monitors review feedback (both AI bot AND upstream human reviewers) and resolves ALL issues until clean approval.
 
+## Contents
+
+- [Dual Review Mode](#dual-review-mode)
+- [Configuration](#configuration)
+- [Severity Detection Patterns](#severity-detection-patterns)
+- [Critical Rules](#critical-rules)
+- [Variables](#variables)
+- [Loop Process](#loop-process)
+- [Bot Comment Detection](#bot-comment-detection)
+- [Stale Review Detection](#stale-review-detection)
+
 ## Dual Review Mode
 
 This step handles TWO review sources simultaneously:

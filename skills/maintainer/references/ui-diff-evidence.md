@@ -4,6 +4,18 @@ Step 7.5 of the maintainer workflow. Trigger logic lives in `implement-and-pr.md
 
 Purpose: make user-facing PRs reviewable. UI evidence tells reviewers what changed, where to look, and whether the diff is trustworthy.
 
+## Contents
+
+- [Capture Rules](#capture-rules)
+- [HTML Report](#html-report)
+- [Artifact Rules](#artifact-rules)
+- [Baseline Fallback](#baseline-fallback)
+- [Link Rules](#link-rules)
+- [Refresh Rules](#refresh-rules)
+- [SPA Navigation Checklist](#spa-navigation-checklist)
+- [Sensitive Data Rule](#sensitive-data-rule)
+- [Anti-Patterns](#anti-patterns)
+
 ## Capture Rules
 
 Capture **actual product screenshots only**:

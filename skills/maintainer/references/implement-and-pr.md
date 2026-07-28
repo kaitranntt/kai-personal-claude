@@ -2,6 +2,17 @@
 
 Steps 4, 4.5, 5, 5.5, 6, 7, 8 of the maintainer workflow.
 
+## Contents
+
+- [Step 4: Create Worktree](#step-4-create-worktree-mandatory)
+- [Step 4.5: Plan](#step-45-plan-flag-gated)
+- [Step 5: Implement](#step-5-implement-route-by-flag-matrix)
+- [Step 5.5: GitHub Progress Update](#step-55-github-progress-update)
+- [Step 6: Comprehension Check](#step-6-comprehension-check-mandatory)
+- [Step 7: Codebase Review](#step-7-codebase-review-optional)
+- [Step 7.5: UI Evidence and PR Composition](#step-75-ui-evidence--pr-composition-conditional--hard-gate)
+- [Step 8: PR to Dev](#step-8-pr-to-dev)
+
 ## Step 4: Create Worktree (MANDATORY)
 
 **Skip if:** `--decompose` triggered (Step 3.5 handles worktrees) or `--skip-worktree`.
