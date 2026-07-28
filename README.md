@@ -34,12 +34,9 @@ Personal Claude Code plugin shipping my daily-driver skills under the `kai:` nam
 
 ## Development
 
-`skills/maintainer/SKILL.md` is generated. Edit `SKILL.src.md` or files under
-`skills/maintainer/references/`, then rebuild:
-
-```bash
-cd skills/maintainer && ./build.sh
-```
+Edit the canonical dispatcher at `skills/maintainer/SKILL.md`. Keep it concise
+and link detailed workflow instructions from `skills/maintainer/references/`;
+do not inline reference bodies into the dispatcher.
 
 ## License
 
