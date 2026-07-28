@@ -2,6 +2,12 @@
 
 Steps 3, 3.5 of the maintainer workflow.
 
+## Contents
+
+- [Step 3: GitHub Issue - Create or Claim](#step-3-github-issue--create-or-claim)
+- [Step 3.5: Decompose Complex Issue](#step-35-decompose-complex-issue---decompose-only)
+- [Epic Creation Workflow](#epic-creation-workflow)
+
 ## Step 3: GitHub Issue — Create or Claim
 
 ### Claim Existing Issue (if issue URL was provided as input)

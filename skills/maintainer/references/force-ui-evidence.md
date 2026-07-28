@@ -2,6 +2,17 @@
 
 `--force-ui` flag: hard-gate UI evidence workflow. Extracted from production-tested PR patterns.
 
+## Contents
+
+- [Hard Gate Behavior](#hard-gate-behavior)
+- [Evidence Modes](#evidence-modes)
+- [Callout Bounding Box Rules](#callout-bounding-box-rules-all-modes)
+- [Capture Parity Checklist](#capture-parity-checklist)
+- [HTML Report Spec](#html-report-spec)
+- [PR Body Templates](#pr-body-templates)
+- [Asset Storage and Naming](#asset-storage--naming)
+- [Commit-Pinned URL Construction](#commit-pinned-url-construction)
+
 ## Hard Gate Behavior
 
 | Scenario | Without `--force-ui` | With `--force-ui` |
